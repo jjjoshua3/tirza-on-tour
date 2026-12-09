@@ -121,15 +121,15 @@ p { margin: 0; text-wrap: pretty; }
 }
 .disc-label strong { font-family: var(--display); font-size: 0.78rem; font-weight: 560; }
 .tonearm {
-  position: absolute; top: 4%; right: 16%; z-index: 4; width: 0.4rem; height: 46%; border-radius: 999px;
-  background: linear-gradient(var(--sand), #8d8376); transform: rotate(-32deg); transform-origin: top center;
+  position: absolute; top: 11%; right: 3%; z-index: 4; width: 0.4rem; height: 46%; border-radius: 999px;
+  background: linear-gradient(var(--sand), #8d8376); transform: rotate(22deg); transform-origin: top center;
   transition: transform 520ms ease; pointer-events: none;
 }
 .tonearm::after {
   content: ""; position: absolute; bottom: -0.35rem; left: -0.28rem; width: 1rem; height: 0.45rem;
   border-radius: 2px; background: #111;
 }
-.deck.is-on .tonearm { transform: rotate(6deg); }
+.deck.is-on .tonearm { transform: rotate(-14deg); }
 
 .certificate {
   border: 1px solid var(--gold);
