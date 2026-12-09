@@ -77,6 +77,7 @@ p { margin: 0; text-wrap: pretty; }
   display: flex;
   align-items: center;
   gap: 1.15rem;
+  margin-left: auto;
 }
 
 .nav a:not(.btn) {
@@ -98,6 +99,14 @@ p { margin: 0; text-wrap: pretty; }
   background: #fff;
   font-weight: 700;
 }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cta-short { display: none; }
 
 .btn {
   display: inline-flex;
@@ -493,9 +502,9 @@ p { margin: 0; text-wrap: pretty; }
 .disc {
   position: absolute;
   z-index: 1;
-  top: 10%;
-  right: 16%;
-  width: min(54%, 17.5rem);
+  top: 11%;
+  right: 6%;
+  width: min(52%, 16.5rem);
   aspect-ratio: 1;
   border: 0;
   padding: 0;
@@ -549,14 +558,14 @@ p { margin: 0; text-wrap: pretty; }
 .tonearm {
   position: absolute;
   z-index: 4;
-  top: 8%;
-  right: 4%;
+  top: 14%;
+  right: 9%;
   width: 0.38rem;
-  height: 42%;
+  height: 38%;
   border-radius: 999px;
   background: linear-gradient(#f4f4f4, #8d8d8d);
   transform-origin: top center;
-  transform: rotate(24deg);
+  transform: rotate(26deg);
   transition: transform 0.5s ease;
   pointer-events: none;
 }
@@ -963,12 +972,16 @@ p { margin: 0; text-wrap: pretty; }
     display: inline-flex;
   }
 
+  .cta-full { display: none; }
+  .cta-short { display: inline; }
+
   .nav {
     display: none;
     position: absolute;
     top: 100%;
     left: 0;
     right: 0;
+    margin-left: 0;
     flex-direction: column;
     align-items: stretch;
     gap: 0.15rem;
