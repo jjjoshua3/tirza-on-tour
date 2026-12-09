@@ -4,20 +4,31 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Tirza on Tour — Tirza Peters, touringcarchauffeur</title>
-    <meta name="description" content="Tirza Peters uit Leeuwarden rijdt voor Veenstra Reizen door Europa. Elke zondag om 12:00 een Coach Vlog. Winnaar YouTube Hype Award 2026." />
-    <meta name="keywords" content="Tirza on Tour, Tirza Peters, Touringcarchauffeur, Veenstra Reizen, Coach Vlog, Leeuwarden, YouTube Hype Award 2026" />
+    <meta
+      name="description"
+      content="Tirza Peters (Tirza on Tour) uit Leeuwarden rijdt voor Veenstra Reizen door Europa en zet elke zondag om 12:00 een Coach Vlog online. Winnaar YouTube Hype Award 2026."
+    />
+    <meta
+      name="keywords"
+      content="Tirza on Tour, Tirza Peters, Touringcarchauffeur, Veenstra Reizen, Coach Vlog, Leeuwarden, YouTube Hype Award 2026"
+    />
     <meta name="author" content="Tirza Peters" />
-    <meta name="theme-color" content="#1A1715" />
-    <meta property="og:title" content="Tirza on Tour — Tirza Peters" />
-    <meta property="og:description" content="Achter het stuur door heel Europa, met de camera altijd mee." />
-    <meta property="og:image" content="photos/tirza-voor-de-bus.jpg" />
+    <meta name="theme-color" content="#C85BB4" />
+    <meta property="og:title" content="Tirza on Tour — Beetje toeren, beetje loeren." />
+    <meta
+      property="og:description"
+      content="Tirza Peters, internationaal touringcarchauffeur bij Veenstra Reizen. Elke zondag 12:00 een Coach Vlog."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="nl_NL" />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:url" content="https://tirzaontour.netlify.app/" />
+    <meta property="og:image" content="https://tirzaontour.netlify.app/photos/tirza-voor-de-bus.jpg" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,560&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Pacifico&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
     <script type="application/ld+json">
       {
@@ -27,19 +38,13 @@
         "alternateName": ["Tirza on Tour", "tirza_ontour"],
         "jobTitle": "Internationaal touringcarchauffeur",
         "email": "tirzaontour@outlook.com",
-        "image": "photos/tirza-voor-de-bus.jpg",
         "homeLocation": { "@type": "Place", "name": "Leeuwarden, Friesland, Nederland" },
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Veenstra Reizen",
-          "address": { "@type": "PostalAddress", "addressLocality": "Surhuisterveen", "addressRegion": "Friesland", "addressCountry": "NL" }
-        },
+        "worksFor": { "@type": "Organization", "name": "Veenstra Reizen" },
         "url": "https://www.youtube.com/@tirza_ontour",
         "sameAs": [
           "https://www.youtube.com/@tirza_ontour",
           "https://www.instagram.com/tirza_ontour/",
-          "https://www.tiktok.com/@tirza_ontour",
-          "https://open.spotify.com/search/Johnny%20Bolk%20Tirza%20Peters"
+          "https://www.tiktok.com/@tirza_ontour"
         ],
         "award": ["YouTube Hype Award 2026", "Genomineerd Televizier-Ring Online-videoserie 2026"]
       }
@@ -48,242 +53,216 @@
   <body>
     <a class="skip" href="#verhaal">Naar inhoud</a>
     <header class="header" id="top">
-      <div class="wrap header-row">
-        <a href="#top" aria-label="Tirza on Tour, naar boven"><img class="badge" src="favicon.svg" width="64" height="64" alt="" /></a>
-        <nav class="nav" aria-label="Secties">
-          <a href="#verhaal">Het Verhaal</a>
-          <a href="#onderweg">Onderweg (Vlogs)</a>
-          <a href="#plaat">De Plaat & Award</a>
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Tirza on Tour, naar boven">
+          <img src="photos/tirza-logo.png" alt="Tirza on Tour" />
+          <svg class="bus-mark" viewBox="0 0 90 120" aria-hidden="true" hidden>
+            <rect x="10" y="6" width="70" height="100" rx="26" fill="none" stroke="#C85BB4" stroke-width="2.4" />
+            <rect x="32" y="12" width="26" height="8" rx="1" fill="none" stroke="#C85BB4" stroke-width="1.6" />
+            <path d="M20 34h50v26H20z" fill="none" stroke="#C85BB4" stroke-width="2" />
+            <path d="M52 42c6 1 10 8 8 14-4 2-10 1-13-3-2-5 1-10 5-11z" fill="#E9A8DF" />
+            <path d="M20 76h14M56 76h14" stroke="#C85BB4" stroke-width="2" />
+            <path d="M16 108h58" stroke="#C85BB4" stroke-width="1.5" stroke-dasharray="2 3" />
+          </svg>
+        </a>
+        <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="nav" aria-label="Hoofdmenu">
+          <a href="#verhaal">Over Tirza</a>
+          <a href="#vlogs">Vlogs</a>
+          <a href="#plaat">LP & Award</a>
           <a href="#samenwerken">Samenwerken</a>
-          <a href="#contact">Contact</a>
+          <a class="btn btn-ink" href="https://www.youtube.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">Zondag 12:00 Vlog</a>
         </nav>
-        <div class="header-actions">
-          <a class="btn btn-terra" href="https://www.youtube.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">Zondag 12:00 Vlog ↗</a>
-          <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="mobiel-menu">Menu</button>
-        </div>
       </div>
-      <nav id="mobiel-menu" class="mobile-nav wrap" data-mobile-nav hidden aria-label="Mobiel">
-        <a href="#verhaal">Het Verhaal</a>
-        <a href="#onderweg">Onderweg (Vlogs)</a>
-        <a href="#plaat">De Plaat & Award</a>
-        <a href="#samenwerken">Samenwerken</a>
-        <a href="#contact">Contact</a>
-      </nav>
     </header>
 
     <main>
-      <section class="hero">
-        <div class="wrap">
-          <p class="mast quiet">Friesland — heel Europa · Veenstra Reizen · Elke zondag 12:00 uur</p>
-          <h1>Achter het stuur door heel Europa, met de camera altijd mee.</h1>
-          <div class="hero-grid">
-            <div>
-              <p class="lede">
-                Ik ben Tirza Peters. Ik woon in Leeuwarden en rijd voor Veenstra Reizen in Surhuisterveen:
-                luxe touringcars en dubbeldekkers, groepsreizen, dagtochten en nachtritten. Schotland,
-                Zwitserland, Parijs, Milaan, Barcelona, de Keukenhof. Zondag om twaalf uur gaat de camera aan.
-              </p>
-              <p class="quiet" style="margin-top: 1rem">
-                Geen studio, geen script. Het werk zit in de cabine, en de vlog is wat daarvan overblijft
-                als de gasten zijn uitgestapt.
-              </p>
-              <a class="note" href="#onderweg" style="display: inline-block; margin-top: 1.6rem">Elke zondag 12:00 uur live. Schuif aan →</a>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="rule"></div>
+            <p class="kicker">Veenstra Reizen · Leeuwarden · Europa</p>
+            <h1 id="hero-title" class="hero-title">
+              Beetje toeren,
+              <span class="script">beetje loeren.</span>
+            </h1>
+            <p class="lead">
+              Tirza Peters uit Leeuwarden. Internationaal touringcarchauffeur bij Veenstra Reizen
+              in Surhuisterveen. Luxe touringcars en dubbeldekkers, en elke zondag om 12:00 een
+              Coach Vlog vanaf de weg.
+            </p>
+            <p class="handle">@TIRZA_ONTOUR</p>
+            <div class="pills">
+              <a class="pill" href="https://www.youtube.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">YouTube</a>
+              <a class="pill" href="https://www.instagram.com/tirza_ontour/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a class="pill" href="https://www.tiktok.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">TikTok</a>
             </div>
-            <div class="collage">
-              <span class="tape tape-a" aria-hidden="true"></span>
-              <span class="tape tape-b" aria-hidden="true"></span>
-              <figure class="print">
-                <img src="photos/tirza-voor-de-bus.jpg" width="1732" height="1299" alt="Tirza Peters voor de rode Veenstra-touringcar. Op het bord staat TIRZA_ONTOUR." />
-                <figcaption>voor de car, Surhuisterveen</figcaption>
-              </figure>
-              <a class="ticket" href="https://www.youtube.com/watch?v=VmN0cNnvd08" target="_blank" rel="noopener noreferrer">
-                <p class="mast">Instapkaart</p>
-                <p style="margin-top: 0.5rem; font-family: var(--display); font-size: 1.7rem; line-height: 1">Leeuwarden → Europa</p>
-                <div class="ticket-rule"></div>
-                <p>Coach Vlog #80 — YouTube Hype Award 2026. De dubbeldekker, en de plaquette op tafel.</p>
-                <p class="note" style="margin-top: 0.4rem">Kijk #80 →</p>
+          </div>
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="photos/tirza-voor-de-bus.jpg" alt="Tirza Peters voor de rode Veenstra-touringcar, bestemmingsbord TIRZA_ONTOUR" />
+              <span class="sticker">@TIRZA_ONTOUR</span>
+              <a class="livebar" href="https://www.youtube.com/watch?v=VmN0cNnvd08" target="_blank" rel="noopener noreferrer">
+                <span>Coach Vlog #80<br /><em>YouTube Hype Award 2026</em></span>
+                <span>Bekijk</span>
+              </a>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <p>SCHOTLAND <span>·</span> PARIJS <span>·</span> VAL THORENS <span>·</span> MILAAN <span>·</span> ZWITSERLAND <span>·</span> KEUKENHOF <span>·</span> ELKE ZONDAG 12:00 UUR <span>·</span> @TIRZA_ONTOUR <span>·</span>&nbsp;</p>
+          <p>SCHOTLAND <span>·</span> PARIJS <span>·</span> VAL THORENS <span>·</span> MILAAN <span>·</span> ZWITSERLAND <span>·</span> KEUKENHOF <span>·</span> ELKE ZONDAG 12:00 UUR <span>·</span> @TIRZA_ONTOUR <span>·</span>&nbsp;</p>
+        </div>
+      </div>
+
+      <section class="section" id="verhaal">
+        <div class="wrap story-grid">
+          <div class="prose">
+            <h2>Van de zorg naar de dubbeldekker</h2>
+            <p>
+              Ik begon in de zorg. Mooi werk, maar mijn hoofd zat al op de weg. Via de taxi haalde
+              ik in de vrije uurtjes mijn busrijbewijs. Daarna <strong>Veenstra Reizen</strong> in
+              Surhuisterveen: luxe touringcars en dubbeldekkers, door Schotland, Zwitserland, Val
+              Thorens, Parijs, Milaan, Barcelona en de Keukenhof.
+            </p>
+            <p>
+              De missie is nuchter: alle rijbewijzen. Dat is gelukt, op twee na.
+              <strong>D1E</strong> en <strong>B1</strong> staan nog open. De rest zit erop, van
+              bromfiets tot bus en vrachtwagen met aanhanger.
+            </p>
+            <p>
+              De comments waren eerst vooral van mannen. Inmiddels schrijven vrouwen dat ze door
+              de vlogs zélf achter het grote stuur willen. Dat telt harder dan een plaquette.
+              <strong>RTL Nieuws</strong> en <strong>Vriendin</strong> pikten het verhaal op.
+            </p>
+            <p class="quote">Beetje toeren, beetje loeren. D1E en B1 nog.</p>
+          </div>
+          <article class="pass" aria-label="Chauffeurspas van Tirza Peters">
+            <p class="kicker">Chauffeurspas</p>
+            <h3>Tirza Peters</h3>
+            <p class="who">Leeuwarden · touringcarchauffeur</p>
+            <p class="codes-label">Behaald</p>
+            <div class="codes">
+              <span class="code">AM</span><span class="code">A1</span><span class="code">A2</span><span class="code">A</span>
+              <span class="code">B</span><span class="code">BE</span><span class="code">C1</span><span class="code">C1E</span>
+              <span class="code">C</span><span class="code">CE</span><span class="code">D1</span><span class="code">D</span>
+              <span class="code">DE</span><span class="code">T</span>
+            </div>
+            <div class="pass-row"><span><span class="letter">D1E</span> Busje met aanhanger</span><b class="open">open</b></div>
+            <div class="pass-row"><span><span class="letter">B1</span> Lichte vierwieler</span><b class="open">open</b></div>
+            <p class="pass-foot">
+              <span>Veenstra Reizen · Surhuisterveen</span>
+              <span>RTL Nieuws · Vriendin</span>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stage" id="plaat">
+        <div class="wrap stage-grid">
+          <div class="deck" data-deck>
+            <div class="sleeve">
+              <p class="kicker">Single · 2026 version</p>
+              <h3>Wanneer zie ik jou eens weer</h3>
+              <p>Johnny Bolk ft. Tirza Peters</p>
+              <p class="script">ook: Blijf Hier Bij Mij</p>
+              <a class="btn btn-line" href="https://open.spotify.com/search/Johnny%20Bolk%20Tirza%20Peters" target="_blank" rel="noopener noreferrer">Luister op Spotify</a>
+            </div>
+            <button type="button" class="disc" data-disc aria-pressed="false" aria-label="Draai de plaat Wanneer zie ik jou eens weer">
+              <span class="disc-label"><strong>tirza</strong><span>on tour</span></span>
+            </button>
+            <div class="tonearm" aria-hidden="true"></div>
+          </div>
+          <div class="award">
+            <p class="kicker">December 2026</p>
+            <div class="award-block">
+              <h2>YouTube Hype Award 2026</h2>
+              <p>Bekendgemaakt in Coach Vlog #80. Gewonnen op de stemmen en hypepunten van de kijkers, niet op een losse jury.</p>
+            </div>
+            <div class="award-block">
+              <h3>Televizier-Ring</h3>
+              <p>Genomineerd voor Online-videoserie 2026.</p>
+            </div>
+            <p class="count" data-count aria-live="polite">0</p>
+            <p class="count-note">Hypepunten op dit apparaat. Geen nepgetal.</p>
+            <button type="button" class="btn btn-line" data-hype>Geef een Hype-punt</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section lilac" id="vlogs">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Onderweg in beeld</h2>
+            <p>Elke zondag 12:00 een Coach Vlog. Dit zijn de ritten waar de kijkers voor blijven zitten.</p>
+          </div>
+          <div class="bento">
+            <a class="feature" href="https://www.youtube.com/watch?v=VmN0cNnvd08" target="_blank" rel="noopener noreferrer">
+              <img src="photos/tirza-voor-de-bus.jpg" alt="" />
+              <div>
+                <p class="kicker">Coach Vlog #80</p>
+                <h3>YouTube Hype Award en de dubbeldekker in Nederland</h3>
+                <span>Bekijk op YouTube</span>
+              </div>
+            </a>
+            <div class="stack">
+              <a class="route" href="https://www.youtube.com/watch?v=382JtsdHUSE" target="_blank" rel="noopener noreferrer">
+                <p class="kicker">Meerdaags</p>
+                <h3>Schotland</h3>
+                <p>Boot naar Newcastle, Jedburgh, en varen over Loch Katrine.</p>
+              </a>
+              <a class="route" href="https://www.youtube.com/watch?v=7yYLiwpAkNk" target="_blank" rel="noopener noreferrer">
+                <p class="kicker">Wintersport</p>
+                <h3>Val Thorens</h3>
+                <p>Heen met het vliegtuig, terug achter het stuur. Sneeuw om de bus.</p>
+              </a>
+              <a class="route" href="https://www.youtube.com/watch?v=gMgHuKqt6us" target="_blank" rel="noopener noreferrer">
+                <p class="kicker">Bergrit</p>
+                <h3>Zwitserland & Italië</h3>
+                <p>De Gotthard, haarspelden, en daarna de drukte van Milaan.</p>
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="asphalt" id="plaat">
-        <div class="wrap asphalt-grid">
-          <div>
-            <p class="mast" style="color: var(--terra)">Johnny Bolk ft. Tirza Peters · 2026</p>
-            <h2 style="margin-top: 0.7rem; font-size: clamp(2.2rem, 4vw, 3.2rem)">Wanneer zie ik jou eens weer</h2>
-            <p class="soft" style="max-width: 28rem; margin-top: 1rem">
-              Een lied voor mensen die vertrekken. De 2026-versie, en eerder ook <em>Blijf Hier Bij Mij</em>.
-              De hoes blijft hier. De plaat draait als je hem opzet.
-            </p>
-            <div class="deck" data-deck>
-              <button class="disc" type="button" data-disc aria-pressed="false" aria-label="Zet de plaat op">
-                <span class="disc-label"><span>JOHNNY BOLK</span><strong>ft. Tirza</strong><span>2026</span></span>
-              </button>
-              <div class="tonearm" aria-hidden="true"></div>
-              <div class="sleeve">
-                <div>
-                  <p class="mast" style="color: var(--terra)">Single · 2026 version</p>
-                  <h3 style="margin-top: 0.8rem">Wanneer zie ik jou eens weer</h3>
-                </div>
-                <p class="note">voor wie op zondag vertrekt</p>
-              </div>
-            </div>
-            <button class="btn btn-terra" type="button" data-play style="margin-top: 1.2rem">Zet de plaat op</button>
-          </div>
-          <article class="certificate">
-            <p class="mast" style="color: var(--terra)">YouTube · december 2026</p>
-            <h2 style="margin-top: 0.8rem; font-size: clamp(2.2rem, 4vw, 3rem)">Hype Award</h2>
-            <p class="soft" style="margin-top: 0.9rem">
-              In Coach Vlog #80 lag hij op tafel. Geen studio-prijs: een plaquette die er kwam doordat
-              mensen elke zondag om 12:00 echt blijven kijken.
-            </p>
-            <div class="rule"></div>
-            <h3 style="font-size: 1.7rem">Televizier-Ring</h3>
-            <p class="soft" style="margin-top: 0.45rem">Online-videoserie 2026, bij de top 20. Genomineerd, niet gewonnen. Dat zeg ik er zelf bij.</p>
-            <p class="count" data-hype-count aria-live="polite">0</p>
-            <p class="soft" style="font-size: 0.9rem">hype-punten vanaf dit apparaat</p>
-            <button class="btn" type="button" data-hype style="margin-top: 0.8rem; border-color: var(--terra); color: var(--terra)">Geef Tirza een Hype-punt</button>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="verhaal">
-        <div class="wrap">
-          <p class="mast" style="color: var(--terra)">Leeuwarden · Surhuisterveen</p>
-          <h2 style="max-width: 40rem; margin-top: 0.6rem; font-size: clamp(2.2rem, 4vw, 3.2rem)">Van de zorg naar de dubbeldekker.</h2>
-          <div class="story">
-            <div class="lede">
-              <p>Het begon in de zorg. Mooi vak, maar mijn hart lag bij groot materieel en asfalt. Eerst de taxi: mensen ophalen, laat thuis, en onderweg het gevoel dat de auto nog lang niet groot genoeg was.</p>
-              <p>In de vrije uurtjes haalde ik mijn busrijbewijs. Daarna Veenstra Reizen. Touringcars, dubbeldekkers, de weg door Europa. Dagtocht of nachtrit, het blijft hetzelfde werk: op tijd zijn, de bocht kennen, en de mensen heel thuisbrengen.</p>
-              <p>Toen ik begon was zo’n 95% van de kijkers man. Inmiddels schrijven vrouwen dat ze door de vlogs zélf de bus in willen. RTL Nieuws en Vriendin hebben dat verhaal opgepakt. Mooier dan een plaquette, al neem ik die ook graag aan.</p>
-            </div>
-            <div>
-              <h3 style="font-size: 1.7rem">Rijbewijs-logboek</h3>
-              <p class="note">alle rijbewijzen, dat is het plan</p>
-              <div class="logbook">
-                <div class="log-row"><span>Bus <span class="quiet">D</span></span><span class="stamp">op zak</span></div>
-                <div class="log-row"><span>Vrachtwagen <span class="quiet">C</span></span><span class="stamp">op zak</span></div>
-                <div class="log-row"><span>Vrachtwagen <span class="quiet">CE</span></span><span class="stamp">op zak</span></div>
-                <div class="log-row"><span>Motor <span class="quiet">A</span></span><span class="stamp">op zak</span></div>
-                <div class="log-row"><span>Volgende</span><span class="stamp">nog open</span></div>
-              </div>
-              <p class="quiet" style="max-width: 22rem; margin-top: 0.9rem; font-size: 0.92rem">D, C, CE en motor zitten erop. De lijst is niet af. Dit is mijn site, niet die van Veenstra.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="band section" id="onderweg">
-        <div class="wrap">
-          <div class="band-head">
-            <div>
-              <p class="mast quiet">Filmstrook</p>
-              <h2 style="margin-top: 0.4rem; font-size: clamp(2.1rem, 4vw, 3rem)">Onderweg in beeld.</h2>
-            </div>
-            <p class="note">Op naar Schotland, of gewoon Den Bosch.</p>
-          </div>
-          <div class="film" tabindex="0" aria-label="Vlogs, horizontaal scrollen">
-            <article class="frame">
-              <div class="sprocket"></div>
-              <p class="mast" style="color: var(--terra)">Nederland</p>
-              <h3 style="margin-top: 0.7rem; font-size: 1.6rem">Coach Vlog #80</h3>
-              <p class="soft" style="margin-top: 0.6rem">De dubbeldekker door het land, en de YouTube Hype Award 2026 op tafel.</p>
-              <a href="https://www.youtube.com/watch?v=VmN0cNnvd08" target="_blank" rel="noopener noreferrer">Bekijk op YouTube ↗</a>
-            </article>
-            <article class="frame">
-              <div class="sprocket"></div>
-              <p class="mast" style="color: var(--terra)">Schotland</p>
-              <h3 style="margin-top: 0.7rem; font-size: 1.6rem">Hooglanden, meerdaags</h3>
-              <p class="soft" style="margin-top: 0.6rem">Boot naar Newcastle, Jedburgh, en varen over Loch Katrine met Veenstra.</p>
-              <a href="https://www.youtube.com/watch?v=382JtsdHUSE" target="_blank" rel="noopener noreferrer">Bekijk op YouTube ↗</a>
-            </article>
-            <article class="frame">
-              <div class="sprocket"></div>
-              <p class="mast" style="color: var(--terra)">Val Thorens</p>
-              <h3 style="margin-top: 0.7rem; font-size: 1.6rem">Wintersport</h3>
-              <p class="soft" style="margin-top: 0.6rem">Heen met het vliegtuig, terug achter het stuur. Sneeuw om de bus.</p>
-              <a href="https://www.youtube.com/watch?v=7yYLiwpAkNk" target="_blank" rel="noopener noreferrer">Bekijk op YouTube ↗</a>
-            </article>
-            <article class="frame">
-              <div class="sprocket"></div>
-              <p class="mast" style="color: var(--terra)">Zwitserland & Milaan</p>
-              <h3 style="margin-top: 0.7rem; font-size: 1.6rem">Over de Gotthard</h3>
-              <p class="soft" style="margin-top: 0.6rem">Haarspelden, de tunnel, en daarna de drukte van Noord-Italië.</p>
-              <a href="https://www.youtube.com/watch?v=gMgHuKqt6us" target="_blank" rel="noopener noreferrer">Bekijk op YouTube ↗</a>
-            </article>
-            <article class="frame">
-              <div class="sprocket"></div>
-              <p class="mast" style="color: var(--terra)">Keukenhof</p>
-              <h3 style="margin-top: 0.7rem; font-size: 1.6rem">Bollenvelden & RTL</h3>
-              <p class="soft" style="margin-top: 0.6rem">Dagtocht met gasten, een VDL Futura, en het gesprek met RTL Nieuws.</p>
-              <a href="https://www.youtube.com/watch?v=B_-uU_eQfjQ" target="_blank" rel="noopener noreferrer">Bekijk op YouTube ↗</a>
-            </article>
-          </div>
-          <p class="social-line">
-            Meer beeld:
-            <a href="https://www.youtube.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">YouTube</a>
-            ·
-            <a href="https://www.instagram.com/tirza_ontour/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            ·
-            <a href="https://www.tiktok.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">TikTok</a>
-          </p>
-        </div>
-      </section>
-
       <section class="section" id="samenwerken">
-        <div class="wrap">
-          <p class="mast" style="color: var(--terra)">Pers & sponsoren</p>
-          <h2 style="max-width: 40rem; margin-top: 0.6rem; font-size: clamp(2.1rem, 4vw, 3.1rem)">Samenwerken, zonder de omweg via de comments.</h2>
-          <p class="lede quiet" style="max-width: 38rem; margin-top: 1rem">
-            Mail rechtstreeks naar <a href="mailto:tirzaontour@outlook.com" style="color: inherit">tirzaontour@outlook.com</a>.
-            Liever een rit die klopt dan een losse preroll.
-          </p>
-          <dl class="press">
-            <div>
-              <dt style="font-family: var(--display); font-size: 1.5rem">Bereik</dt>
-              <dd>100.000+ weergaven op de grote Coach Vlogs. 58.000+ abonnees op YouTube. Elke zondag om 12:00 een vaste afspraak. @tirza_ontour op YouTube, Instagram en TikTok.</dd>
-            </div>
-            <div>
-              <dt style="font-family: var(--display); font-size: 1.5rem">Wie kijkt</dt>
-              <dd>Trouwe zondagkijkers, mensen uit transport en reizen, en een groeiende groep vrouwen en jongeren die het vak willen. Bekend van RTL Nieuws en Vriendin.</dd>
-            </div>
-            <div>
-              <dt style="font-family: var(--display); font-size: 1.5rem">Wat past</dt>
-              <dd>Een dedicated stuk in de vlog, Reels op Instagram en TikTok, of meereizen en ambassadeurschap rond transport, reizen of vrouwen achter het stuur.</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="band section" id="contact">
-        <div class="wrap contact">
+        <div class="wrap work-grid">
           <div>
-            <h2 style="font-size: clamp(2.2rem, 4vw, 3rem)">Schrijf Tirza.</h2>
-            <p class="lede quiet" style="margin-top: 0.8rem">Zakelijk, pers, of een vraag voor de Q&A. Het komt op hetzelfde adres terecht.</p>
-            <p style="margin-top: 1.2rem; font-family: var(--display); font-size: 1.25rem">tirzaontour@outlook.com</p>
-            <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.9rem">
+            <p class="kicker">Pers en sponsoren</p>
+            <h2>Samenwerken</h2>
+            <p class="lead">Een plek in de zondagse vlog, of een rit die echt bij het merk past. Geen losse preroll die niemand uitzit.</p>
+            <div class="stats">
+              <div class="stat"><strong>100K+</strong><span>views per vlog</span></div>
+              <div class="stat"><strong>12:00</strong><span>elke zondag</span></div>
+              <div class="stat"><strong>3</strong><span>kanalen, één stem</span></div>
+            </div>
+            <p class="lead">Samenwerkingen in transport, reizen en lifestyle. De community zit klaar, en een groeiend deel daarvan wil zelf het vak in. Bekend van RTL Nieuws en Vriendin.</p>
+            <p class="mail">tirzaontour@outlook.com</p>
+            <div class="actions">
               <a class="btn btn-ink" href="mailto:tirzaontour@outlook.com">Mail Tirza</a>
-              <button class="btn btn-line" type="button" data-copy>Kopieer e-mail</button>
+              <button type="button" class="btn btn-line" data-copy>Kopieer e-mail</button>
             </div>
           </div>
-          <div>
+          <div id="contact">
             <div class="tabs" role="tablist" aria-label="Soort bericht">
-              <button class="tab" type="button" role="tab" data-tab="zakelijk" aria-selected="true">Zakelijk / Samenwerking</button>
-              <button class="tab" type="button" role="tab" data-tab="kijker" aria-selected="false">Berichtje van een kijker</button>
+              <button type="button" class="tab" role="tab" id="tab-zakelijk" aria-selected="true" data-tab="zakelijk">Zakelijke aanvraag / Pers</button>
+              <button type="button" class="tab" role="tab" id="tab-kijker" aria-selected="false" data-tab="kijker">Berichtje van een kijker</button>
             </div>
-            <form name="tirza-contact" method="POST" action="/bedankt.html" data-netlify="true" data-netlify-honeypot="bot-field" data-contact>
+            <form class="form" name="tirza-contact" method="POST" action="/bedankt.html" data-netlify="true" data-netlify-honeypot="bot-field">
               <input type="hidden" name="form-name" value="tirza-contact" />
-              <input type="hidden" name="soort" value="Zakelijk / samenwerking" data-soort />
+              <input type="hidden" name="soort" value="Zakelijk / pers" data-soort />
               <p class="hp"><label>Niet invullen <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
               <div class="fields">
                 <label class="field">Naam <input required name="naam" autocomplete="name" /></label>
                 <label class="field">E-mail <input required type="email" name="email" autocomplete="email" /></label>
+                <label class="field wide" data-org>Organisatie <input name="organisatie" autocomplete="organization" /></label>
+                <label class="field wide">Bericht <textarea required name="bericht" rows="5" placeholder="Wat wil je maken, en wanneer speelt het?"></textarea></label>
               </div>
-              <label class="field" data-org>Organisatie <input name="organisatie" autocomplete="organization" /></label>
-              <label class="field">Bericht <textarea required name="bericht" data-bericht rows="5" placeholder="Wat wil je maken, en wanneer speelt het?"></textarea></label>
-              <button class="btn btn-terra" type="submit" data-submit>Verstuur</button>
+              <button type="submit" class="btn btn-ink">Verstuur</button>
             </form>
           </div>
         </div>
@@ -293,15 +272,17 @@
     <footer class="footer">
       <div class="wrap footer-grid">
         <div>
-          <img class="badge" src="favicon.svg" width="72" height="72" alt="" />
-          <p class="soft" style="max-width: 18rem; margin-top: 0.8rem; font-size: 0.92rem">Tirza Peters · touringcarchauffeur bij Veenstra Reizen · Leeuwarden. Elke zondag 12:00.</p>
+          <strong>@TIRZA_ONTOUR</strong>
+          <p>Tirza Peters · touringcarchauffeur bij Veenstra Reizen · Leeuwarden. Elke zondag 12:00.</p>
         </div>
-        <nav aria-label="Footer">
-          <a href="#verhaal">Het Verhaal</a>
-          <a href="#onderweg">Onderweg (Vlogs)</a>
-          <a href="#plaat">De Plaat & Award</a>
+        <nav aria-label="Socials en pagina">
+          <a href="https://www.youtube.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.instagram.com/tirza_ontour/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.tiktok.com/@tirza_ontour" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="#verhaal">Over Tirza</a>
+          <a href="#vlogs">Vlogs</a>
+          <a href="#plaat">LP & Award</a>
           <a href="#samenwerken">Samenwerken</a>
-          <a href="#contact">Contact</a>
         </nav>
       </div>
       <div class="legal">
